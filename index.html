@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CC FAT Practice</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">CC</div>
+      <div>
+        <div class="brand-title">CC FAT Practice</div>
+        <div class="brand-sub">37 programs · 415 MCQs</div>
+      </div>
+    </div>
+    <a class="test-btn" href="#/test" id="testLink">
+      <span class="test-icon">▶</span>
+      <span>
+        <span class="test-title">Start MCQ test</span>
+        <span class="test-sub" id="testProgress">415 questions</span>
+      </span>
+    </a>
+    <input class="search" id="search" type="search" placeholder="Filter programs" autocomplete="off">
+    <nav id="menu" class="menu"></nav>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <div class="topbar-title" id="topbarTitle">CC FAT Practice</div>
+    </header>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+<script src="assets/data/codes.js"></script>
+<script src="assets/data/mcq.js"></script>
+<script src="assets/highlight.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
